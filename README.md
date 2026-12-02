@@ -1,55 +1,39 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Katy — Engineer beyond the surface" width="100%" />
+  <img src="assets/header.svg" alt="KatyDev — Software development" width="100%" />
 </div>
 
 <br />
 
-### 01 / ABOUT ME
+## About me
 
-**Building software from the kernel to the cloud.**
+I'm **KatyDev**, a C++ and full-stack developer with a focus on Windows internals, reverse engineering, game tooling and backend development.
 
-I'm Katy, a C++ and full-stack developer focused on low-level programming, Windows internals, reverse engineering and game tooling. I enjoy understanding how systems work beneath the surface and building clean, precise software.
+I work across the software stack, from low-level systems to application architecture.
 
-### 02 / CORE EXPERTISE
+## Technology stack
 
-<table>
-<tr>
-<td width="50%"><strong>LOW-LEVEL DEVELOPMENT</strong><br /><sub>C++ · Systems programming · Windows internals</sub></td>
-<td width="50%"><strong>REVERSE ENGINEERING</strong><br /><sub>Binary analysis · Debugging · Game internals</sub></td>
-</tr>
-<tr>
-<td><strong>GAME TOOLING</strong><br /><sub>Cheat development · Game internals · Technical research</sub></td>
-<td><strong>FULL-STACK DEVELOPMENT</strong><br /><sub>Backend architecture · APIs · Frontend</sub></td>
-</tr>
-</table>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" />
+</p>
 
-### 03 / TECHNICAL PROFILE
+## Areas of focus
 
-![C++](https://img.shields.io/badge/C%2B%2B-111923?style=flat-square&logo=cplusplus&logoColor=74e5dc)
-![Windows internals](https://img.shields.io/badge/Windows_Internals-111923?style=flat-square&logoColor=74e5dc)
-![Reverse engineering](https://img.shields.io/badge/Reverse_Engineering-111923?style=flat-square)
-![Backend](https://img.shields.io/badge/Backend-111923?style=flat-square)
-![Full stack](https://img.shields.io/badge/Full_Stack-111923?style=flat-square)
-
-```cpp
-struct Developer {
-    static constexpr auto primary_language = "C++";
-    static constexpr auto focus = "Systems & Full Stack";
-    static constexpr auto mindset = "Understand. Build. Refine.";
-};
-```
-
-### 04 / PUBLIC WORK
-
-| Repository | Project |
+| Domain | Focus |
 | :--- | :--- |
-| [katy-assets](https://github.com/ekaterinayar62/katy-assets) | Project assets |
-| [botsniperdiscord](https://github.com/ekaterinayar62/botsniperdiscord) | Discord bot |
+| Systems | C++ · Windows internals · Low-level development |
+| Reverse engineering | Binary analysis · Debugging · Game internals |
+| Game tooling | Cheat development · Technical research |
+| Full stack | Backend architecture · APIs · Frontend |
 
-### 05 / DEVELOPMENT PHILOSOPHY
+## Public projects
 
-> Understand the internals. Engineer with precision. Build without compromises.
+[**botsniperdiscord**](https://github.com/ekaterinayar62/botsniperdiscord) — Discord bot  
+[**katy-assets**](https://github.com/ekaterinayar62/katy-assets) — Project assets
 
 <div align="center">
-  <img src="assets/footer.svg" alt="Low-level thinking. High-level execution." width="100%" />
+  <img src="assets/footer.svg" alt="KatyDev" width="100%" />
 </div>
