@@ -6,20 +6,23 @@
 
 ## About KatyDev
 
-I develop software across two different layers: low-level systems and full-stack applications. My interests include C++, Windows internals, reverse engineering, game tooling and backend architecture.
+I develop software across two different layers: low-level systems and full-stack applications. My interests include C, C++, Assembly, C#, Windows internals, reverse engineering, game tooling and backend architecture.
 
 I approach development with an emphasis on understanding the underlying system, writing maintainable software and improving the implementation rather than just the interface.
 
 ## Languages &amp; technologies
 
 <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="46" height="46" alt="C" title="C" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="46" height="46" alt="C++" title="C++" /> &nbsp;
+  <img src="assets/assembly.svg" width="46" height="46" alt="Assembly" title="Assembly" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="46" height="46" alt="C#" title="C#" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" title="JavaScript" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" title="TypeScript" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="46" height="46" alt="Node.js" title="Node.js" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="46" height="46" alt="React" title="React" />
   <br />
-  <sub>C++ &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; Node.js &nbsp; · &nbsp; React</sub>
+  <sub>C &nbsp; &middot; &nbsp; C++ &nbsp; &middot; &nbsp; Assembly &nbsp; &middot; &nbsp; C# &nbsp; &middot; &nbsp; JavaScript &nbsp; &middot; &nbsp; TypeScript &nbsp; &middot; &nbsp; Node.js &nbsp; &middot; &nbsp; React</sub>
 </div>
 
 ## Engineering focus
